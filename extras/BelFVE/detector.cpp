@@ -188,7 +188,7 @@ void DetectorTask(void* arg)
     {
       PublishSlot();
     }
-    vTaskDelayUntil(&last, pdMS_TO_TICKS(1));
+    xTaskDelayUntil(&last, pdMS_TO_TICKS(1));
   }
 }
 
